@@ -1,2 +1,4 @@
 # belajar-github-lagi
-Langkah Awal Untuk Belajat Github Lagi
+
+Repositori ini dibuat untuk mendokumentasikan proses belajar GitHub dari awal. 
+Tujuan: memahami dasar Git, commit, branch, pull request, dan kolaborasi.
